@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/stefa/OneDrive/Documents/Engine/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.3\\bin\\mingw\\bin\\c++.exe\" -IC:/Users/stefa/OneDrive/Documents/Engine/core -IC:/Users/stefa/OneDrive/Documents/Engine/raylib/include -g -std=gnu++14 -fdiagnostics-color=always -o CMakeFiles\\Engine.dir\\core\\Item.cpp.obj -c C:\\Users\\stefa\\OneDrive\\Documents\\Engine\\core\\Item.cpp",
+  "file": "C:/Users/stefa/OneDrive/Documents/Engine/core/Item.cpp",
+  "output": "C:/Users/stefa/OneDrive/Documents/Engine/cmake-build-debug/CMakeFiles/Engine.dir/core/Item.cpp.obj"
+},
+{
+  "directory": "C:/Users/stefa/OneDrive/Documents/Engine/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.3\\bin\\mingw\\bin\\c++.exe\" -IC:/Users/stefa/OneDrive/Documents/Engine/core -IC:/Users/stefa/OneDrive/Documents/Engine/raylib/include -g -std=gnu++14 -fdiagnostics-color=always -o CMakeFiles\\Engine.dir\\core\\main.cpp.obj -c C:\\Users\\stefa\\OneDrive\\Documents\\Engine\\core\\main.cpp",
+  "file": "C:/Users/stefa/OneDrive/Documents/Engine/core/main.cpp",
+  "output": "C:/Users/stefa/OneDrive/Documents/Engine/cmake-build-debug/CMakeFiles/Engine.dir/core/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/stefa/OneDrive/Documents/Engine/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.3\\bin\\mingw\\bin\\c++.exe\" -IC:/Users/stefa/OneDrive/Documents/Engine/core -IC:/Users/stefa/OneDrive/Documents/Engine/raylib/include -g -std=gnu++14 -fdiagnostics-color=always -o CMakeFiles\\Engine.dir\\core\\Player.cpp.obj -c C:\\Users\\stefa\\OneDrive\\Documents\\Engine\\core\\Player.cpp",
+  "file": "C:/Users/stefa/OneDrive/Documents/Engine/core/Player.cpp",
+  "output": "C:/Users/stefa/OneDrive/Documents/Engine/cmake-build-debug/CMakeFiles/Engine.dir/core/Player.cpp.obj"
+}
+]
